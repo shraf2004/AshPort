@@ -10,7 +10,7 @@ PUBLIC_FILES = {
     "involve.html", "projects.html", "research.html", "skills.html",
     "portfolio.css", "portfolio.js", "favicon.svg",
     "img.jpg", "david.jpg", "HackHarvard.jpg", "team.jpg", "Harvard.jpg",
-    "mit.jpg", "john harvard.jpg",
+    "mit.jpg", "john harvard.jpg", "Hackmit Win.png", "Scholarship.jpg",
 }
 app = FastAPI(title="Ashraful Islam Tutul | Portfolio")
 
