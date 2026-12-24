@@ -7,8 +7,8 @@ from fastapi.responses import FileResponse, HTMLResponse
 BASE_DIR = Path(__file__).resolve().parent
 PUBLIC_FILES = {
     "about.html", "contact.html", "education.html", "index.html",
-    "involve.html", "projects.html", "research.html", "resume.html", "skills.html",
-    "portfolio.css", "portfolio.js", "favicon.svg", "Ash.pdf",
+    "involve.html", "projects.html", "research.html", "skills.html",
+    "portfolio.css", "portfolio.js", "favicon.svg",
     "img.jpg", "david.jpg", "HackHarvard.jpg", "team.jpg", "Harvard.jpg",
     "mit.jpg", "john harvard.jpg",
 }
@@ -18,16 +18,6 @@ app = FastAPI(title="Ashraful Islam Tutul | Portfolio")
 @app.get("/", response_class=HTMLResponse)
 async def read_root():
     return HTMLResponse((BASE_DIR / "index.html").read_text(encoding="utf-8"))
-
-
-@app.get("/resume", response_class=FileResponse)
-@app.get("/uploads/Resume.pdf", response_class=FileResponse)
-async def download_resume():
-    return FileResponse(
-        BASE_DIR / "Ash.pdf",
-        media_type="application/pdf",
-        filename="Ashraful_Islam_Tutul_Resume.pdf",
-    )
 
 
 @app.get("/Ashraf.png", response_class=FileResponse)

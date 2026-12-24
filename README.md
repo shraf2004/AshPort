@@ -1,6 +1,6 @@
 # Ashraful Islam Tutul — Portfolio
 
-A responsive personal portfolio built from Ashraful's latest résumé. It highlights selected AI projects, research, experience, education, awards, and community involvement.
+A responsive personal portfolio. It highlights selected AI projects, research, experience, education, awards, and community involvement.
 
 ## Run locally
 
@@ -14,14 +14,8 @@ Open `http://localhost:8000` in a browser.
 ## Routes
 
 - `/` — portfolio
-- `/contact.html` ? contact form and profile links
-- `/resume.html` ? resume preview
-- `/resume` — downloadable résumé
+- `/contact.html` — contact form and profile links
 - `/health` — health check
-
-## Resume
-
-[Download the PDF](Ash.pdf).
 
 ## Contact form
 
